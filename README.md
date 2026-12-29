@@ -2,7 +2,9 @@
 
 Avatar Creator for Blender can use two optional local engines. This page lists the supported installation channels for Windows. The Avatar Creator extension and its three content packs come with your purchase.
 
-**Installer status** · The engine files are undergoing distribution checks. There are no public engine downloads here yet. Model files from upstream projects cannot replace the Avatar Creator installer.
+[Model licenses and sources](LICENSES.md) · [Releases](https://github.com/AVCSuite/Downloads/releases)
+
+**Windows installers** · The complete engine downloads are undergoing distribution checks. Model archives contain weights and configuration files. They cannot be installed on their own or loaded as Avatar Creator content packs.
 
 | Feature | Engine | Documentation |
 | --- | --- | --- |

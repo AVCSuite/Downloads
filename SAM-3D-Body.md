@@ -1,6 +1,6 @@
 # Body Motion Transfer
 
-[All downloads](README.md)
+[All downloads](README.md) · [Model licenses and sources](LICENSES.md)
 
 Body Motion Transfer uses SAM 3D Body to estimate motion from a video on your computer. An Avatar Creator engine release includes the inference runtime, models and the software that connects them to Blender.
 

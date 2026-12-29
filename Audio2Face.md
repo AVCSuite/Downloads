@@ -1,6 +1,6 @@
 # Lip Sync
 
-[All downloads](README.md)
+[All downloads](README.md) · [Model licenses and sources](LICENSES.md)
 
 Lip Sync uses NVIDIA Audio2Face-3D to generate facial movement from audio. The Avatar Creator engine prepares a local inference plan for your GPU. The first run may take longer.
 
