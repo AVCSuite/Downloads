@@ -2,18 +2,23 @@
 
 [All downloads](README.md) · [Model licenses and sources](LICENSES.md)
 
-Body Motion Transfer uses SAM 3D Body to estimate motion from a video on your computer. An Avatar Creator engine release includes the inference runtime, models and the software that connects them to Blender.
+SAM 3D Body estimates motion from your video. Avatar Creator transfers that motion to the rig. Processing runs on your computer.
 
-**Availability** · The Windows installer has not been published yet.
+## Set up the RC9 release candidate
 
-## Preparing your system
+- Use Blender 5.2 on Windows x64 or Linux x86-64 with a compatible NVIDIA driver. Linux validation uses Ubuntu 22.04 under WSL2.
+- The engine requires CUDA compute capability 8.0 or higher and at least 8 GB of VRAM.
+- Allow 16 GB of free storage for setup, plus room for your projects and caches.
 
-- The configuration tested so far uses Windows 11 x64, Blender 5.2 and an NVIDIA GeForce RTX 4070 with a compatible driver.
-- Allow at least 14 GB of free storage for the online installation, plus space for your video and project files.
-- The default engine directory is `%LOCALAPPDATA%\AVC\Engines\SAM3DBody\windows-x64`, with a separate folder for each version.
+Enable online access in Blender. Generate an avatar, then open **AVC → Pose and Animation → Body Motion Transfer**. Review the terms before selecting **Install**. Your download includes [AVC support files](https://github.com/AVCSuite/Downloads/releases/tag/avc-engines-rc9), the model and the required platform dependencies. If interrupted, retry to resume. Wait for **Ready** before using **Analyze Video**.
 
-When an installer is available, generate an avatar and choose **Pose and Animation → Body Motion Transfer → Install**. Enable Blender online access for downloads. If a download stops, retry to reuse verified parts.
+## Default engine folders
+
+- Windows uses `%LOCALAPPDATA%\AVC\Engines\SAM3DBody\windows-x64`.
+- Linux uses `$XDG_DATA_HOME/AVC/Engines/SAM3DBody/linux-x64`, normally under `~/.local/share`.
+
+Each engine version has its own subfolder outside the extension. A model archive alone cannot be installed as an offline engine.
 
 ## Upstream projects
 
-[Meta SAM 3D Body](https://github.com/facebookresearch/sam-3d-body) · [Model access](https://huggingface.co/facebook/sam-3d-body-dinov3) · [SAM License](https://github.com/facebookresearch/sam-3d-body/blob/main/LICENSE) · [DINOv3 License](https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md)
+[Meta SAM 3D Body](https://github.com/facebookresearch/sam-3d-body) · [Model access](https://huggingface.co/facebook/sam-3d-body-dinov3) · [SAM License](https://github.com/facebookresearch/sam-3d-body/blob/main/LICENSE) · [DINOv3 License](https://github.com/facebookresearch/dinov3/blob/main/LICENSE.md) · [CUDA terms](https://docs.nvidia.com/cuda/eula/)
